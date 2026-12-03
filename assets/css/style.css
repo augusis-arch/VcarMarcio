@@ -57,6 +57,14 @@
   object-fit: contain;
 }
 
+.texto-imagem2 {
+  max-width: 100%; /* Garante que não encoste nas bordas nem no ícone */
+  max-height: 100%; /* Mantém a altura do botão padronizada */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
 
 .perfil-info {
   text-align: left;
