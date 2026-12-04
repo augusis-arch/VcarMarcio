@@ -1,6 +1,23 @@
 /* Importa a fonte Source Sans Pro (atualizada como Source Sans 3 no Google Fonts) */
 @import url('https://googleapis.com');
 
+.texto-secundario {
+  font-size: 11px;
+  line-height: 16px;
+  color: #FFFFFF;
+  text-align: center;
+  font-family: 'Source Sans Pro', 'Source Sans 3', sans-serif;
+  line-height: 1.5;     /* Dá um respiro agradável entre a linha em inglês e a em português */
+  margin: 16px 0;       /* Espaçamento em cima e embaixo da div */
+
+
+
+}
+
+
+
+
+
 .texto-instrucao {
   color: #FFFFFF;
   text-align: center;
