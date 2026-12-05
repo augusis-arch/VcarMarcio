@@ -23,6 +23,15 @@
   margin: 16px 0;       /* Espaçamento em cima e embaixo da div */
 }
 
+.texto-instrucao2 {
+  color: #FFFFFF;
+  text-align: left;
+  font-family: 'Source Sans Pro', 'Source Sans 3', sans-serif;
+  font-size: 16px;      /* Você pode ajustar o tamanho aqui se quiser maior ou menor */
+  line-height: 1.5;     /* Dá um respiro agradável entre a linha em inglês e a em português */
+  margin: 16px 0;       /* Espaçamento em cima e embaixo da div */
+}
+
 
 
 .footer-texto {
